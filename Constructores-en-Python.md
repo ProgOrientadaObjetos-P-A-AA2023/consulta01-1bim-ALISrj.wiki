@@ -37,3 +37,4 @@ _Sintaxis de la declaración constructora:_
 Referencias bibliográficas:
 
 * GeeksforGeeks. (2023). Constructors in Python. GeeksforGeeks. https://www.geeksforgeeks.org/constructors-in-python/
+* uniwebsidad. (n.d.). 14.4. Métodos especiales (Algoritmos de Programación con Python). Uniwebsidad. https://uniwebsidad.com/libros/algoritmos-python/capitulo-14/metodos-especiales#:~:text=Un%20m%C3%A9todo%20para%20mostrar%20objetos%20Para%20mostrar%20objetos%2C,El%20m%C3%A9todo%20__str__%20tiene%20un%20solo%20par%C3%A1metro%2C%20self.
