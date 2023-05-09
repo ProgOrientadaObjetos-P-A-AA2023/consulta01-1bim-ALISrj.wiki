@@ -9,13 +9,9 @@
       
 ![image](https://user-images.githubusercontent.com/115765816/236967609-e47c1aeb-24a5-4199-a383-70d816451c33.png)
 
-¿Qué son los Atributos?
-
+¿Qué son los Atributos de clase y atributos de instancia?
 Los atributos no son más que variables, que pertenecen a un objeto.
-
-¿Qué son los atributos de Clase?
-
-Son atributos que se digitan en una clase con un valor por defecto, para que al momento de crear un objetos, todos estos objetos, tengan el mismo valor por defecto, en el caso del ejemplo, todos los coches que creemos, tendrán 4 puertas y 4 ruedas y estarán apagados, esto no significa que no podamos cambiar su valor después.
+En general, las variables de instancia son para datos únicos de cada instancia y las variables de clase son para atributos y métodos compartidos por todas las instancias de la clase.
 
 ![image](https://user-images.githubusercontent.com/115765816/236967648-e596a2bf-d2c4-4182-b2d1-36af22835e2a.png)
 
@@ -35,3 +31,4 @@ Fuentes bibliográficas:
 * Guzman, H. C. (n.d.). Atributos y métodos | Curso de Python | Hektor Profe. https://docs.hektorprofe.net/python/programacion-orientada-a-objetos/atributos-y-metodos/
 
 * J2logo. (2022, January 16). Programación orientada a objetos (POO) en Python. J2LOGO. https://j2logo.com/python/tutorial/programacion-orientada-a-objetos/#poo-python
+* 9. Clases. (n.d.). Python Documentation. https://docs.python.org/es/3/tutorial/classes.html
