@@ -15,3 +15,10 @@ También podemos hacer referencia a sus métodos `.` así: `car1.encender`:
 ![image](https://user-images.githubusercontent.com/115765816/236977903-7d67eaa9-4589-4ba4-9656-bfaff996d313.png)
 ![image](https://user-images.githubusercontent.com/115765816/236977919-8ee155b7-e06a-400a-9776-6d55528ec2e3.png)
 
+Podemos saber de que clase viene un objeto con type():
+
+![image](https://user-images.githubusercontent.com/115765816/236979219-46d9402f-cae3-4171-95ac-068a61f931c3.png)
+![image](https://user-images.githubusercontent.com/115765816/236979237-fcc5cf70-3bc1-4d0a-b081-c92db389f381.png)
+
+Referencias Bibliográficas:
+* Objetos y Clases - Aprende Python. (n.d.). Aprende Python. https://aprendepython.es/core/modularity/oop/
