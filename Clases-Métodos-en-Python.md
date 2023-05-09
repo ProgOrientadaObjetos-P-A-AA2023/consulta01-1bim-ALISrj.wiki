@@ -4,12 +4,13 @@
 ![image](https://user-images.githubusercontent.com/115765816/236960853-10e99459-e95c-41cc-9f24-c1f342b6c1de.png)
 
 > **Python es un lenguaje orientado a objetos, es decir que cuando asignamos valores o creamos variables, estamos creando objetos a partir de modelos de datos ya predefinidos por python.**
-> **Estos modelos de datos son clases, podemos crear nuestras propias clases, las cuales funcionan como moldes, para crear objetos. Una clase es una entidad que define una serie de atributos que determinan un estado (datos) y un comportamiento, operaciones sobre los datos que modifican su estado(métodos).**
+> **Estos modelos de datos son clases, al crear una nueva clase, se crea un nuevo tipo de objeto, permitiendo crear nuevas instancias de ese tipo. Una clase es una entidad que define una serie de atributos que determinan un estado (datos) y un comportamiento, operaciones sobre los datos que modifican su estado(métodos).**
 > **Así es como se ve una clase en Python:**
       
 ![image](https://user-images.githubusercontent.com/115765816/236967609-e47c1aeb-24a5-4199-a383-70d816451c33.png)
 
 ¿Qué son los Atributos de clase y atributos de instancia?
+
 Los atributos no son más que variables, que pertenecen a un objeto.
 En general, las variables de instancia son para datos únicos de cada instancia y las variables de clase son para atributos y métodos compartidos por todas las instancias de la clase.
 
