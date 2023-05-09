@@ -27,16 +27,6 @@ Al igual que los atributos son variables que pertenecen a un objeto, los método
 
 Existe una palabra importante que reciben los métodos en el ejemplo, la palabra "self" este palabra hace referencia a los propios atributos del objeto, si no incluimos esta palabra y digitamos `encendido = True` estaríamos creando una variable llamada "encendido", con self, cuando el objeto llama al método le dice cambia mí mismo atributo encendido y asígnale tal valor.
 
-Modificadores de acceso:
-Python usa el símbolo ‘_’ para determinar el control de acceso para un miembro de datos específico o una función miembro de una clase. Los especificadores de acceso en Python tienen un papel importante que desempeñar en la protección de los datos contra el acceso no autorizado y en la prevención de su explotación.
-Una clase en Python tiene tres tipos de modificadores de acceso:
-
-* Modificador de acceso público = ruedas = 4
-* Modificador de acceso protegido = _ruedas = 4
-* Modificador de acceso privado = __ruedas = = 4
-
-En Python, cuando un atributo es privado, no significa que esté totalmente restringido acceder el valor de la variable, al declarar una atributo privado, acceder al atributo fuera de la clase es permitido, pero queda a total responsabilidad del programador, usualmente si vemos código de alguien más y tiene atributos "privados" debemos tomar en cuenta que, la persona que desarrolló el código decidió que el atributo debe ser privado, y nosotros debemos tratarlo como tal.
-
 En resumen:
 Una clase es una plantilla genérica de un objeto. La clase proporciona variables iniciales de estado (donde se guardan los atributos) e implementaciones de comportamiento (métodos)
 
