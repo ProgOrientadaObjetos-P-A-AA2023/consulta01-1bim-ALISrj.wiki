@@ -19,6 +19,21 @@ Tipos de constructores :
 
 ![image](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-ALISrj/assets/115765816/c01f82dc-e0e2-4bb0-8288-0a588e67aa52)
 
+***
+
+**Ventajas de usar constructores en Python:**
+
+* _Fácil de implementar: Los constructores son fáciles de implementar en Python y se pueden definir utilizando el método __init__()._
+* _Mejor legibilidad: los constructores mejoran la legibilidad del código al dejar claro qué valores se están inicializando y cómo se están inicializando._
+* _Encapsulación: Los constructores se pueden utilizar para aplicar la encapsulación, asegurándose de que los atributos del objeto se inicializan correctamente y de forma controlada._
+
+**Desventajas de usar constructores en Python:**
+
+* _Sobrecarga no soportada: A diferencia de otros lenguajes orientados a objetos, Python no admite la sobrecarga de métodos. Esto significa que no puede tener varios constructores con diferentes parámetros en una sola clase._
+* _Los constructores pueden ser innecesarios: En algunos casos, los constructores pueden no ser necesarios, ya que los valores predeterminados de los atributos pueden ser suficientes. En estos casos, el uso de un constructor puede agregar complejidad innecesaria al código._
+
+***
+
 Referencias bibliográficas:
 
 * GeeksforGeeks. (2023). Constructors in Python. GeeksforGeeks. https://www.geeksforgeeks.org/constructors-in-python/
