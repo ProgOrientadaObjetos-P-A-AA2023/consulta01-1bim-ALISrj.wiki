@@ -25,6 +25,9 @@ Al igual que los atributos son variables que pertenecen a un objeto, los método
 
 ![image](https://user-images.githubusercontent.com/115765816/236967677-61d1ecd5-40ef-4ee2-acb8-b201486d6cb9.png)
 
+Existe una palabra importante que reciben los métodos en el ejemplo, la palabra "self" este palabra hace referencia a los propios atributos del objeto, si no incluimos esta palabra y digitamos `encendido = True` estaríamos creando una variable llamada "encendido", con self, cuando el objeto llama al método le dice cambia mí mismo atributo encendido y asignale tal valor.
+
+
 En resumen:
 Una clase es una plantilla genérica de un objeto. La clase proporciona variables iniciales de estado (donde se guardan los atributos) e implementaciones de comportamiento (métodos)
 
