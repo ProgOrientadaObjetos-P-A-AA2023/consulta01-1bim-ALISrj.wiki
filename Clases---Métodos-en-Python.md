@@ -24,9 +24,3 @@ Son atributos que se crean con un valor por defecto, para que al momento de crea
 Al igual que los atributos son variables que pertenecen a un objeto, los métodos son funciones que pertenecen a un objeto. Los métodos se digitan en la clase y al crear objetos nos permiten configurar un comportamiento de los objetos creados según el contexto, en el ejemplo los comportamientos que tienen nuestros coches son encenderse o apagarse.
 
 ![image](https://user-images.githubusercontent.com/115765816/236967677-61d1ecd5-40ef-4ee2-acb8-b201486d6cb9.png)
-
-
-Fuentes bibliográficas:
-* Guzman, H. C. (n.d.). Atributos y métodos | Curso de Python | Hektor Profe. https://docs.hektorprofe.net/python/programacion-orientada-a-objetos/atributos-y-metodos/
-
-* J2logo. (2022, January 16). Programación orientada a objetos (POO) en Python. J2LOGO. https://j2logo.com/python/tutorial/programacion-orientada-a-objetos/#poo-python
