@@ -24,3 +24,6 @@ Son atributos que se digitan en una clase con un valor por defecto, para que al 
 Al igual que los atributos son variables que pertenecen a un objeto, los métodos son funciones que pertenecen a un objeto. Los métodos se digitan en la clase y al crear objetos nos permiten configurar un comportamiento de los objetos creados según el contexto, en el ejemplo los comportamientos que tienen nuestros coches son encenderse o apagarse.
 
 ![image](https://user-images.githubusercontent.com/115765816/236967677-61d1ecd5-40ef-4ee2-acb8-b201486d6cb9.png)
+
+En resumen:
+Una clase es una plantilla genérica de un objeto. La clase proporciona variables iniciales de estado (donde se guardan los atributos) e implementaciones de comportamiento (métodos)
