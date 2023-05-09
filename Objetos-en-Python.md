@@ -33,3 +33,4 @@ En Python, cuando un atributo es privado, no significa que esté totalmente rest
 
 Referencias Bibliográficas:
 * Objetos y Clases - Aprende Python. (n.d.). Aprende Python. https://aprendepython.es/core/modularity/oop/
+* Greyrat, R. (2022, July 5). Modificadores de acceso en Python: público, privado y protegido – Barcelona Geeks. https://barcelonageeks.com/modificadores-de-acceso-en-python-publico-privado-y-protegido/
