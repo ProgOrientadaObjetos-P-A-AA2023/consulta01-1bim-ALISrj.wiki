@@ -28,6 +28,7 @@ Al igual que los atributos son variables que pertenecen a un objeto, los método
 En resumen:
 Una clase es una plantilla genérica de un objeto. La clase proporciona variables iniciales de estado (donde se guardan los atributos) e implementaciones de comportamiento (métodos)
 
+
 Fuentes bibliográficas:
 * Guzman, H. C. (n.d.). Atributos y métodos | Curso de Python | Hektor Profe. https://docs.hektorprofe.net/python/programacion-orientada-a-objetos/atributos-y-metodos/
 
