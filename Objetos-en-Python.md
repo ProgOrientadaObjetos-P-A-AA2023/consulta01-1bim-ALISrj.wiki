@@ -1,4 +1,4 @@
-# **OBJETOS EN PYTHON**
+**OBJETOS EN PYTHON**
 
 _Un objeto representa una instancia única de alguna clase(a través de los valores de sus atributos) e interactúa con otros objetos (o consigo mismo) a través de sus métodos. Cuando creamos un objeto, dentro de él existirán todos los atributos y métodos de la clase con la que fue creado un objeto consta de:_
 
