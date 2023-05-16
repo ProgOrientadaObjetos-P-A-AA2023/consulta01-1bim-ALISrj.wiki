@@ -1,4 +1,4 @@
-# **Clases**
+**Clases**
 
 ![image](https://user-images.githubusercontent.com/115765816/236960853-10e99459-e95c-41cc-9f24-c1f342b6c1de.png)
 ***
